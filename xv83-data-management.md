@@ -1,5 +1,5 @@
 Many ACS researchers working at CSIRO will be able to store data and code on `xv83`.
-This wiki page contains initial/draft thoughts on how we manage that space.
+This wiki page contains initial/draft thoughts on how we might manage that space.
 To start the conversation,
 here's a representation of how the existing content on `xv83` might be organised:
 
