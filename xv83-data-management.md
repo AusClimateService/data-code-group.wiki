@@ -1,14 +1,52 @@
 Many ACS researchers working at CSIRO will be able to store data and code on `xv83`.
-They can essentially do what we like in their own personal directory on `xv83`
-(e.g. `/g/data/xv83/you123`),
-but when it comes to sharing data with other researchers there will need to be some
+This wiki page contains initial/draft thoughts on how we manage that space.
+To start the conversation,
+here's a representation of how the existing content on `xv83` might be organised:
+
+```
+xv83/
+├── shared
+│   ├── authoritative
+│   │   ├── CAFE
+│   │   │   ├── README
+│   │   │   ├── CAFE60v1
+│   │   │   ├── CAFE-f5
+│   │   │   └── CAFE-f6
+│   ├── processed
+│   │   ├── AWAP
+│   │   │   ├── code
+│   │   │   └── data
+│   │   ├── HadISST
+│   │   │   ├── code
+│   │   │   └── data
+│   │   └── JRA55
+│   │   │   ├── code
+│   │   │   └── data
+│   └── replicas
+│   │   └── CCI_fire
+│   │   │   ├── README
+│   │   │   └── *.nc
+├── users
+│   ├── bxn599
+│   ├── cm2704
+│   ├── dbi599
+│   ├── dr6273
+│   ├── ds0092
+│   ├── kd7073
+│   ├── mxt599
+│   └── tm4888
+```
+
+Researchers can essentially do what they like in their own personal `users` directory on `xv83`
+(i.e. `/g/data/xv83/users/you123`),
+but when it comes to `shared` data there will need to be some
 standards/guidelines to ensure usability, transparency and reproducibility. 
-This wiki page contains initial/draft thoughts on what those standards should be.
 
 ### Authoritative datasets
 
-`/g/data/vx83/authoritative`
+`/g/data/vx83/shared/authoritative`
 
+##### Description 
 An authoritative dataset is the original/source version of a dataset.
 For instance, the raw output (or raw with a minimal amount of post-processing)
 from a model run or observational platform.
@@ -19,20 +57,30 @@ which requires the authors to provide a bunch of detail about the dataset
 for the public catalogue entry.
 Upon publication, the dataset is issued with a DOI.
 
+##### Requirements
+A README file that describes the dataset in detail.
+This means the details typically provided in an NCI data catalogue entry.
+
 ### Replica datasets 
 
 `/g/data/vx83/replica`
 
+##### Description 
 Many analyses conducted for the ACS will involve authoritative datasets
 that aren't already available on NCI (e.g. a global reanalysis).
 If there isn't a natural home elsewhere on NCI,
 it may be necessary to download a (partial or complete) replica
 of such a dataset and store it in `xv83`.
 
+##### Requirements
+A README file explaining when, how and what was downloaded from the authoritative source,
+with appropriate links to documentation on the dataset. 
+
 ### Processed data  
 
 `/g/data/vx83/processed`
 
+##### Description
 While it isn't always necessary to store and share processed data
 (because if you make the code and raw/original data available the processed data can be recreated),
 it many cases it can be useful.
@@ -41,3 +89,6 @@ to achieve a desired grid resolution, temporal frequency or file format,
 through to more complex processing to calculate a statistical quantity or climate diagnostic.
 While the simple manipulations are likely to only be of use to other researchers within the ACS,
 the complex products might be made available to stakeholders and/or the public. 
+
+##### Requirements
+code, steps, software environment
