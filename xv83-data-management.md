@@ -5,36 +5,36 @@ here's a representation of how the existing content on `xv83` might be organised
 
 ```
 xv83/
-├── shared
-│   ├── authoritative
-│   │   ├── CAFE
+├── shared/
+│   ├── authoritative/
+│   │   ├── CAFE/
 │   │   │   ├── README
-│   │   │   ├── CAFE60v1
-│   │   │   ├── CAFE-f5
-│   │   │   └── CAFE-f6
-│   ├── processed
-│   │   ├── AWAP
-│   │   │   ├── code
-│   │   │   └── data
-│   │   ├── HadISST
-│   │   │   ├── code
-│   │   │   └── data
-│   │   └── JRA55
-│   │   │   ├── code
-│   │   │   └── data
-│   └── replicas
-│   │   └── CCI_fire
+│   │   │   ├── CAFE60v1/
+│   │   │   ├── CAFE-f5/
+│   │   │   └── CAFE-f6/
+│   ├── processed/
+│   │   ├── AWAP/
+│   │   │   ├── code/
+│   │   │   └── data/
+│   │   ├── HadISST/
+│   │   │   ├── code/
+│   │   │   └── data/
+│   │   └── JRA55/
+│   │   │   ├── code/
+│   │   │   └── data/
+│   └── replicas/
+│   │   └── CCI_fire/
 │   │   │   ├── README
 │   │   │   └── *.nc
-├── users
-│   ├── bxn599
-│   ├── cm2704
-│   ├── dbi599
-│   ├── dr6273
-│   ├── ds0092
-│   ├── kd7073
-│   ├── mxt599
-│   └── tm4888
+├── users/
+│   ├── bxn599/
+│   ├── cm2704/
+│   ├── dbi599/
+│   ├── dr6273/
+│   ├── ds0092/
+│   ├── kd7073/
+│   ├── mxt599/
+│   └── tm4888/
 ```
 
 Researchers can essentially do what they like in their own personal `users` directory on `xv83`
