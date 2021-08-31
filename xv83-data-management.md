@@ -106,3 +106,7 @@ Ideally the `code/` directory should be a git repository that is hosted in the
 [ACS GitHub organisation](https://github.com/AusClimateService) or
 on [NCI GitLab](https://git.nci.org.au) so there's a place that members
 of `xv83` can submit issues and ask questions about the processed data.
+
+As an example, AGCD data has been processed (see `/g/data/xv83/dbi599/agcd`) and the
+`code` directory is a git repository hosted at:  
+https://github.com/AusClimateService/agcd 
