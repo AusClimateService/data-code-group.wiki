@@ -13,6 +13,7 @@ https://git.nci.org.au
 
 - Everything (i.e. code, issues, pull requests) in a public repo can be viewed (and downloaded) by anyone, but only NCI account holders can interact with the repo (i.e. submit or respond to issues and pull requests)
 - You can also have a private (specified maintainers only) or internal (NCI account holders only) repo
+- With the community version of GitLab that NCI is running you can create individual repos/projects but not GitLab Groups
 - Free to NCI account holders
 - Code is hosted on NCI servers
 
