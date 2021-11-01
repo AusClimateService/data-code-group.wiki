@@ -1,9 +1,19 @@
 The Data and Code Group has been established within Work Package 4 to develop and implement data and code standards across ACS Project 2 and to coordinate the associated infrastructure, support and reporting to management.
 
-## Links
+## Survey
  
-Survey: https://forms.office.com/r/ZhdfGVNnsr 
+https://forms.office.com/r/ZhdfGVNnsr 
 
+People we should ask to fill it out:
+- Chun-Hsu Su (WP1; BARRA)
+- Andrew Dowdy (WP2; BARPA)
+- Marcus Thatcher (WP2; CCAM)
+- Doug Richardson (WP2; CAFE)
+- Chloe Mackallah / Justin Peter (WP2; evaluation / bias correction)
+- Michael Grose / Sugata Narsey (WP2; projection data synthesis)
+- Paul Gregory (WP2; multi-week to multi-annual)
+- Hamish Ramsay (WP2; hazard evaluation)
+- Christian Stassen (WP2; RAV)
 
 ## People
 
