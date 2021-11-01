@@ -6,14 +6,16 @@ https://forms.office.com/r/ZhdfGVNnsr
 
 People we should ask to fill it out:
 - Chun-Hsu Su (WP1; BARRA)
-- Andrew Dowdy (WP2; BARPA)
-- Marcus Thatcher (WP2; CCAM)
-- Doug Richardson (WP2; CAFE)
-- Chloe Mackallah / Justin Peter (WP2; evaluation / bias correction)
-- Michael Grose / Sugata Narsey (WP2; projection data synthesis)
-- Paul Gregory (WP2; multi-week to multi-annual)
-- Hamish Ramsay (WP2; hazard evaluation)
-- Christian Stassen (WP2; RAV)
+- Michael Grose / Sugata Narsey (WP2; leads)
+  - Andrew Dowdy (WP2; BARPA)
+  - Marcus Thatcher (WP2; CCAM)
+  - Doug Richardson (WP2; CAFE)
+  - Paul Gregory (WP2; multi-week to multi-annual)
+  - Chloe Mackallah / Ulrike Bende-Michl (WP2; evaluation / bias correction leads)
+    - Justin Peter (WP2; bias correction)
+    - Hamish Ramsay (WP2; hazard evaluation)
+    - Christian Stassen (WP2; RAV)
+
 
 ## People
 
