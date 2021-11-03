@@ -5,17 +5,25 @@ The Data and Code Group has been established within Work Package 4 to develop an
 https://forms.office.com/r/ZhdfGVNnsr 
 
 People we should ask to fill it out:
-- Chun-Hsu Su (WP1; BARRA)
-- Michael Grose / Sugata Narsey (WP2; leads)
-  - Andrew Dowdy (WP2; BARPA)
-  - Marcus Thatcher (WP2; CCAM)
-  - Doug Richardson (WP2; CAFE)
-  - Paul Gregory (WP2; multi-week to multi-annual)
-  - Chloe Mackallah / Ulrike Bende-Michl (WP2; evaluation / bias correction leads)
-    - Justin Peter (WP2; bias correction)
-    - Hamish Ramsay (WP2; hazard evaluation)
-    - Christian Stassen (WP2; RAV)
-
+- Work Package 1 (Leads: Chun-Hsu Su and Damien Irving)
+  - Chun-Hsu Su (BARRA)
+  - Damien Irving (NCI Reference Climate Data Collection)
+- Work Package 2 (Leads: Michael Grose and Sugata Narsey)
+  - Andrew Dowdy (BARPA)
+  - Marcus Thatcher (CCAM)
+  - Doug Richardson (CAFE)
+  - Paul Gregory (multi-week to multi-annual)
+  - Chloe Mackallah / Ulrike Bende-Michl (evaluation / bias correction)
+    - Justin Peter (bias correction)
+    - Hamish Ramsay (hazard evaluation)
+    - Christian Stassen (realised added value)
+- Work Package 3 (Leads: Kathy McInnes and Claire Spillman)
+  - Julian O'Grady (coastal bathymetry)
+  - Julian O'Grady (wave model)
+  - Hamish Ramsay (synthetic TCs)
+  - Wendy Sharples (storm surge modelling)
+  - Claire Spillman (seasonal sea level prediction using ACCESS-S2)
+  - Grant Smith (wave hindcast) 
 
 ## People
 
