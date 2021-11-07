@@ -1,5 +1,3 @@
-## Survey
- 
 https://forms.office.com/r/ZhdfGVNnsr 
 
 People we should ask to fill it out:
