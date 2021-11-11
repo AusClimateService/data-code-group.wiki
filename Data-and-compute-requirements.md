@@ -1,6 +1,7 @@
-https://forms.office.com/r/ZhdfGVNnsr 
+Survey: https://forms.office.com/r/ZhdfGVNnsr   
+Requirements summary: https://airtable.com/shrUFD3VFc7xjDPRE
 
-People we should ask to fill it out:
+People we should ask for information:
 - Work Package 1 (Leads: Chun-Hsu Su and Damien Irving)
   - Chun-Hsu Su (BARRA)
   - Damien Irving (NCI Reference Climate Data Collection)
@@ -20,8 +21,3 @@ People we should ask to fill it out:
   - Wendy Sharples (storm surge modelling)
   - Claire Spillman (seasonal sea level prediction using ACCESS-S2)
   - Grant Smith (wave hindcast) 
-
-# Results
-
-https://airtable.com/shrUFD3VFc7xjDPRE
-
