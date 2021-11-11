@@ -8,12 +8,10 @@ People can get involved as active members or part of the consultation list.
 
 Attend meetings and collectively do the work of the group. This level of involvement is for people with a large time allocation to ACS and a strong interest in data and code standards.
 
-Coordinators:
+Current active members:
 - Damien Irving
 - Chloe Mackallah
 - Mitchell Black
-
-Current active members:
 - Jennifer Mitchell 
 - Naomi Berger
 - Chun-Hsu Su
