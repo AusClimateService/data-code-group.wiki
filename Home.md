@@ -25,3 +25,4 @@ Current active members:
 The people the group consults when making decisions (i.e. people who regularly write code and process data for ACS Project 2).
 
 Current consultation list:
+- Doug Richardson
