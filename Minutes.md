@@ -1,3 +1,23 @@
+## 15/11/21
+
+Attendees: Damien Irving, Mitchell Black, Chloe Mackallah, Jennifer Mitchell, Dougie Squire, Claire Trenham, Chun-Hsu Su, Christian Stassen, Naomi Berger
+
+Notes:
+- At this week's Work Package 4 meeting, Damien, Chloe and Mitch have been asked to give a presentation about the Data and Code Group (i.e. who we are, what we're doing, etc). The purpose of today's meeting was to run through the [slides for that presentation](https://docs.google.com/presentation/d/13stt8f270NlKducMlxSTvFEvwK_FuBhX0qCUNF1Gtk4/edit?usp=sharing) to make sure we're all on the same page regarding the various activities of the group 
+- The ACS Data and Product Register is maintained by the ACS Information Governance Group and is currently available as a [spreadsheet on GovTeams](https://govteams.sharepoint.com/:x:/s/priorityworkclimateandresilienceservices/Ea-UHwyTmZRFgcUQr0rtfLcBAnjnKBbEf093Vx89wOzBZA?e=1Bx5K1)
+  - Ask Jennifer Mitchell for access
+  - It collects the following information: Title, Description, Purpose, Resource Type, Format, Identifier, Access URL, Licence, Copyright, Security Classification, Custodian/Point of Contact, Lineage, Data Source, Usage limitations, Date of collection, Date of release, Location, Legal Authority
+  - Authoritative datasets (e.g. BARRA) don't need to list all their input datasets
+- The xv83 compute allocation (approx 11 MSU per quarter) comes out of the general CSIRO allocation, which may not be sustainable in the long run
+  - Many survey responses are yet to come in but it seems a number of work units within project 2 are relying on using ACS compute
+- Some of the data on xv83 has a different group membership and thus doesn't come up in some reports of storage on xv83
+
+Actions: 
+- [ ] Damien to ask (at the next Work Package leaders meeting) if and how the Data and Code Group should interact with data users and producers beyond Project 2 (e.g. from ABS, GA, etc)
+- [ ] Investigate options for automated data formatting checks
+- [ ] Damien to add advice on licenses (and perhaps other optional best practices) to the code roapmap 
+
+
 ## 19/10/21
 
 Attendees: Damien Irving, Mitchell Black, Chloe Mackallah, Jennifer Mitchell
@@ -22,8 +42,8 @@ Notes:
 
 Actions:
 - [ ] Consider inviting the new solutions architect being employed by BoM and someone from Work Package 3 to come to one of our next meetings (and perhaps to join as part of the active membership). [Note from after meeting: David Jones also suggested inviting Wendy Sharples, Justin Freeman and Doerte Jakob to our initial meetings]
-- [ ] Damien and Mitch to work on case studies/examples of how to deal with code that we don’t own and/or didn’t write.
+- [x] Damien and Mitch to work on case studies/examples of how to deal with code that we don’t own and/or didn’t write.
 - [ ] Ask David Jones and Richard Matear to clarify what storage/projects the BoM has available on NCI.
-- [ ] Start to develop a list of anticipated data volumes across Project 2.
-- [ ] Chloe to draft an initial discussion paper on ACS data standards.
+- [x] Start to develop a list of anticipated data volumes across Project 2.
+- [x] Chloe to draft an initial discussion paper on ACS data standards.
 - [ ] Chloe to find out whether the CSIRO RDP is interoperable (now or in the future) so that it might be able to sync with the ACS register (and the whole of government register).
