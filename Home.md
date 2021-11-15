@@ -18,6 +18,7 @@ Current active members:
 - Christian Stassen
 - Claire Trenham
 - Marcus Thatcher
+- Dougie Squire
 
 ### Consultation list
 
