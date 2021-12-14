@@ -26,3 +26,4 @@ The people the group consults when making decisions (i.e. people who regularly w
 
 Current consultation list:
 - Doug Richardson
+- Vanessa Hernaman
