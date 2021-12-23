@@ -6,4 +6,5 @@ Draft agenda items for our next meeting:
 4. Coordinating/collaborating with Climate Services for Agriculture.
 5. Application for an new NCI reference data collection ("ACS Public Data - CORDEX") [Chloe]
 6. Data file compliance checker [Chloe]
+7. Common shapefiles [Damien]
 
