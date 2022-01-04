@@ -7,4 +7,5 @@ Draft agenda items for our next meeting:
 5. Application for an new NCI reference data collection ("ACS Public Data - CORDEX") [Chloe]
 6. Data file compliance checker [Chloe]
 7. Common shapefiles [Damien]
+8. AgData Hub collection of BoM data (with commercial license) for CSIRO users [Damien]
 
