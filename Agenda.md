@@ -1,11 +1,14 @@
 Draft agenda items for our next meeting:
 
-1. Chun-Hsu Su circulated a hierarchy of data products from BARRA2/BARPA perspective. It could be adapted into the ACS Data Standards as a sort of Controlled Vocabulary for ACS data levels? [Chloe]
-2. Progress update on the NCI Reference Climate Data Collection (limited by storage on ia39) [Damien]
+1. ACS Data Standards [Chloe]
+  - Chun-Hsu Su circulated a hierarchy of data products from BARRA2/BARPA perspective
+  - Data file compliance checker [Chloe]
+2. Progress update on the Australian Community Reference Climate Data Collection @ NCI [Damien]
 3. Progress update on collecting survey responses from ACS work units and thus data/compute planning. [Damien]
+  - Dougie suggested a quarterly call for allocation requests - might be hard to plan further ahead than that
 4. Coordinating/collaborating with Climate Services for Agriculture (contacts: Roger B, Craig H)
-5. Application for an new NCI reference data collection ("ACS Public Data - CORDEX") [Chloe - application submitted]
-6. Data file compliance checker [Chloe]
-7. Common shapefiles [Damien]
-8. AgData Hub collection of BoM data (with commercial license) for CSIRO users [Damien]
+5. Application for a new NCI reference data collection ("ACS Public Data - CORDEX") [Chloe - application submitted]
+6. Common shapefiles [Damien]
+7. AgData Hub collection of BoM data (with commercial license) for CSIRO users [Damien]
+8. Federated Climate Data Initiative [Damien]
 
