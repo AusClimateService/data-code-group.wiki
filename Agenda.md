@@ -12,4 +12,5 @@ Draft agenda items for our next meeting:
 7. AgData Hub collection of BoM data (with commercial license) for CSIRO users [Damien]
 8. Federated Climate Data Initiative [Damien]
 9. Data workflow for CMIP and CCAM [Michael, Marcus]
+10. Meeting frequency: do we need to set a regular recurring time for these meetings?
 
