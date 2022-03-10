@@ -11,4 +11,5 @@ Draft agenda items for our next meeting:
 6. Common shapefiles [Damien]
 7. AgData Hub collection of BoM data (with commercial license) for CSIRO users [Damien]
 8. Federated Climate Data Initiative [Damien]
+9. Data workflow for CMIP and CCAM [Michael, Marcus]
 
