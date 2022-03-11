@@ -6,6 +6,7 @@
 1. Data workflow for CMIP and CCAM [Michael, Marcus, Ben]
 1. Application for a new NCI reference data collection ("ACS Public Data - CORDEX") [Chloe - application submitted]
 1. Progress update on collecting information from ACS work units and data/compute planning. [Damien, Chloe]
+1. An ACS [documentation repo](https://github.com/AusClimateService/AusClimateService)? [Damien, Michael]
 1. A repository for common shapefiles? [Damien]
 1. AgData Hub collection of BoM data (with commercial license) for CSIRO users [Damien]
 1. Progress update on the [Australian Community Reference Climate Data Collection @ NCI](https://github.com/aus-ref-clim-data-nci) [Damien]
