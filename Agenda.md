@@ -1,7 +1,7 @@
 ### Agenda items for 17 March
 
 1. ACS Data Standards [Chloe]
-    - Hierarchy of data products [Chloe, Chun-Hsu]
+    - [Hierarchy of data products](https://github.com/AusClimateService/AusClimateService/blob/main/data_hierarchy.md) [Chloe, Chun-Hsu]
     - Data file metadata standards [[axiom](https://github.com/AusClimateService/axiom); Chloe, Ben]
 1. Data workflow for CMIP and CCAM [Michael, Marcus, Ben]
 1. Application for a new NCI reference data collection ("ACS Public Data - CORDEX") [Chloe - application submitted]
