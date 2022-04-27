@@ -1,3 +1,19 @@
+## 17/3/22
+
+Attendees: Damien Irving, Mitchell Black, Chloe Mackallah, Dougie Squire, Claire Trenham, Christian Stassen, Naomi Berger, Francois Delage, Ben Schroeter
+
+Notes:
+- Chloe is working on defining a [hierarchy of data products](https://github.com/AusClimateService/AusClimateService/blob/main/data_hierarchy.md)
+- Ben is working on a tool called [axiom](https://github.com/AusClimateService/axiom) for handling/editing file metadata (e.g. for CORDEX compliance) 
+- An ACS [documentation repo](https://github.com/AusClimateService/AusClimateService) has been created for general documentation.
+- There is an AgData Hub collection of BoM data (with commercial license) for CSIRO users on the CSIRO HPC systems. For instance, the commercially licensed AGCD dataset is located at `/datasets/work/af-cdp/work/agcd/` on Petrichor.
+- We've started the process of adding datasets to the [Australian Community Reference Climate Data Collection @ NCI](https://github.com/aus-ref-clim-data-nci).
+- Tom Remenyi had a brief chat with Damien about ACS joining the [Federated Climate Data Initiative](https://www.eratos.com/journal/federated-climate-data-initiative-newsletter-1). He'll update the group further as Tom provides more details.
+- We're going to aim to have monthly Data and Code Group meetings.
+
+Actions:
+- [ ] Damien to look at the possibility of a repository for common shapefiles
+
 ## 15/11/21
 
 Attendees: Damien Irving, Mitchell Black, Chloe Mackallah, Jennifer Mitchell, Dougie Squire, Claire Trenham, Chun-Hsu Su, Christian Stassen, Naomi Berger
@@ -14,7 +30,7 @@ Notes:
 
 Actions: 
 - [ ] Damien to ask (at the next Work Package leaders meeting) if and how the Data and Code Group should interact with data users and producers beyond Project 2 (e.g. from ABS, GA, etc)
-- [ ] Investigate options for automated data formatting checks
+- [x] Investigate options for automated data formatting checks
 - [ ] Damien to add advice on licenses (and perhaps other optional best practices) to the code roapmap 
 
 
