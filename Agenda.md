@@ -1,5 +1,6 @@
 ### Agenda items for April meeting
 
+1. Review action items from [previous meeting minutes](https://github.com/AusClimateService/data-code-group/wiki/Minutes)
 1. Coordinating/collaborating with Climate Services for Agriculture (contacts: Roger B, Craig H)
 1. Publishing options for non-ESGF data outside of NCI (why and how) (Claire)
 1. ia39 structure roadmap, and a CORDEX-like DRS strategy (Chloe)
