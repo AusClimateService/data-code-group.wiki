@@ -12,7 +12,7 @@ Current active members:
 - Damien Irving
 - Chloe Mackallah
 - Mitchell Black
-- Jennifer Mitchell 
+- Clare Richards 
 - Naomi Berger
 - Chun-Hsu Su
 - Christian Stassen
