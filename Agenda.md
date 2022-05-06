@@ -9,4 +9,4 @@
 
 ### Items for future meetings
 
-1. Coordinating/collaborating with Climate Services for Agriculture (contacts: Roger B, Craig H)
+1. Coordinating/collaborating with Climate Services for Agriculture (contacts: Roger B, Craig H, Alicia T)
