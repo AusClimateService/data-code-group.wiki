@@ -1,4 +1,4 @@
-### Agenda items for April meeting
+### Agenda items for 6 May meeting
 
 1. Review action items from [previous meeting minutes](https://github.com/AusClimateService/data-code-group/wiki/Minutes)
 1. Coordinating/collaborating with Climate Services for Agriculture (contacts: Roger B, Craig H)
