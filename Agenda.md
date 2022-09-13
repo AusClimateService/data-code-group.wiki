@@ -1,4 +1,4 @@
-### Agenda items for ?? September meeting
+### Agenda items for 16 September meeting
 
 1. Coordinating/collaborating with Climate Services for Agriculture (contacts: Roger B, Craig H, Alicia T)
 
