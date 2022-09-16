@@ -2,7 +2,7 @@
 
 1. Coordinating/collaborating with Climate Services for Agriculture (contacts: Roger B, Craig H, Alicia T)
 
-1. CORDEX-CMIP6+ DRS confirmation, collaboration & contribution (see https://github.com/AusClimateService/data-code-group/blob/main/data_standards.md) (Chloe M & Damien I)
+1. CORDEX-CMIP6+ DRS confirmation, collaboration & contribution (see https://github.com/AusClimateService/data-code-group/blob/main/data_standards.md and https://github.com/AusClimateService/data-code-group/pull/15) (Chloe M & Damien I)
 
 1. BARPA-R global file attributes (see https://github.com/AusClimateService/BARPA-data-release/issues/2) (Christian S)
 
