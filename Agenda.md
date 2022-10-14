@@ -4,4 +4,4 @@
 
 1. Versioning in our DRS (Chun-Hsu S): https://github.com/AusClimateService/data-code-group/issues/17
 
-1. Data chunking strategies (Justin P)
+1. Data chunking strategies (Justin P, Ben Ng)
