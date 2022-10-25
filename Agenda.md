@@ -1,6 +1,6 @@
 ### Agenda items for 16 September meeting
 
-1. Formalisation of D&CG, and drafted Terms of Reference (Chloe M)
+1. Formalisation of D&CG, and drafted [Terms of Reference](https://github.com/AusClimateService/data-code-group/blob/main/terms_of_reference.md) (Chloe M)
 
 1. Versioning in our DRS (Chun-Hsu S): https://github.com/AusClimateService/data-code-group/issues/17
 
